@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quintin Smith is a computer science student building software across audio technology, machine learning, and systems engineering.">
+  <meta name="theme-color" content="#101b24">
+  <meta property="og:title" content="Quintin Smith — Software Engineer">
+  <meta property="og:description" content="Software, audio technology, machine learning, and systems.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://quinnsmitth.github.io">
+  <title>Quintin Smith — Software Engineer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Quintin Smith home">QS<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-link" href="https://github.com/Quinnsmitth" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE · SOFTWARE ENGINEERING</p>
+        <h1>Quintin<br><span>Smith.</span></h1>
+        <p class="hero-lede">I build software where <em>engineering</em>, <em>sound</em>, and <em>curiosity</em> meet.</p>
+        <p class="hero-detail">Computer science student focused on audio technology, machine learning, and systems software.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="assets/2-Resume.pdf" download>Download resume <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="https://github.com/Quinnsmitth" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="https://www.linkedin.com/in/quinnsmith29/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="mailto:quinnsmitth@gmail.com">Email <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-portrait">
+        <img src="assets/headshot.jpg" alt="Professional headshot of Quintin Smith wearing a blue suit and tie">
+        <div class="portrait-caption"><span>QUINTIN SMITH</span><span>SOFTWARE ENGINEERING</span></div>
+      </div>
+      <div class="hero-index"><span>01 / 05</span><span>SCROLL TO EXPLORE</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-label"><span>01</span> ABOUT</div>
+      <div class="intro-content">
+        <h2>Curious by nature.<br><span>Engineer by practice.</span></h2>
+        <p>I'm Quintin Smith, a computer science student at Ithaca College graduating in May 2027. I enjoy figuring out how things work and turning that curiosity into useful software. My projects include an audio machine learning system for predicting guitar pedal parameters, a multithreaded HTTP proxy server, and a TrueNAS-based home lab. I like working across the stack—from audio preprocessing and model evaluation to socket programming, concurrency, Linux administration, and self-hosted infrastructure. I have also taught Python programming, helping students turn concepts into working games and automation projects. I'm looking for an entry-level software engineering opportunity where I can keep learning, solve challenging technical problems, and contribute to thoughtful products, particularly in audio software, creative technology, or systems engineering.</p>
+        <div class="intro-meta"><span>ITHACA COLLEGE</span><span>COMPUTER SCIENCE · MAY 2027</span><span>SOFTWARE × SOUND</span></div>
+      </div>
+    </section>
+
+    <section class="projects section-wrap" id="projects">
+      <div class="section-heading">
+        <div><div class="section-label"><span>02</span> SELECTED WORK</div><h2>Things I've <span>built.</span></h2></div>
+        <p>A selection of experiments and applications exploring sound, software, and systems.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-feature">
+          <div class="project-art neuro-art"><div class="art-label">AUDIO / MACHINE LEARNING</div><div class="signal-line"></div><div class="pedal-shape"><span>NP</span><small>NEUROPEDAL</small></div><div class="art-number">01</div></div>
+          <div class="project-info"><div class="project-kicker">01 — AUDIO ML · 2025–PRESENT</div><h3>NeuroPedal</h3><p>An end-to-end deep learning system that predicts guitar overdrive pedal parameters directly from WAV audio recordings.</p><div class="project-facts"><span>ROLE <b>Developer</b></span><span>RESULT <b>Sub-2-point mean absolute error</b></span></div><div class="tag-list"><span>Python</span><span>PyTorch</span><span>ResNet-34</span><span>Mel Spectrograms</span></div><a class="project-link" href="https://github.com/Quinnsmitth/NeuroPedal" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art proxy-art"><div class="art-label">NETWORKING / SYSTEMS</div><div class="terminal-window"><div class="terminal-bar"><i></i><i></i><i></i></div><p><b>$</b> ./proxy_server</p><p><span>HTTP/1.0</span> 200 OK</p><p class="terminal-muted">threaded request · cache</p></div><div class="art-number">02</div></div>
+          <div class="project-info"><div class="project-kicker">02 — SYSTEMS PROGRAMMING · 2025</div><h3>Multithreaded Web Proxy Server</h3><p>A concurrent HTTP/1.0 proxy server in C using TCP sockets and POSIX threads to handle simultaneous client connections.</p><div class="project-facts"><span>ROLE <b>Developer</b></span><span>RESULT <b>1 MiB thread-safe LRU cache</b></span></div><div class="tag-list"><span>C</span><span>POSIX Threads</span><span>TCP/IP</span><span>HTTP</span></div><a class="project-link" href="https://github.com/Quinnsmitth" target="_blank" rel="noreferrer">Find project on GitHub <span>↗</span></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art drum-art"><div class="art-label">LINUX / SELF-HOSTED INFRASTRUCTURE</div><div class="drum-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-number">03</div></div>
+          <div class="project-info"><div class="project-kicker">03 — PERSONAL HOME LAB · 2024–PRESENT</div><h3>Personal Home Lab</h3><p>A TrueNAS-based home server providing network storage and self-hosted services including Plex and Immich.</p><div class="project-facts"><span>ROLE <b>Builder &amp; administrator</b></span><span>FOCUS <b>Storage, networking &amp; services</b></span></div><div class="tag-list"><span>TrueNAS</span><span>Linux</span><span>Networking</span><span>SMB</span></div><a class="project-link" href="https://github.com/Quinnsmitth" target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience section-wrap" id="experience">
+      <div class="section-label"><span>03</span> EXPERIENCE &amp; EDUCATION</div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-date">SUMMER 2025</div><div><h3>Python Instructor</h3><p class="timeline-org">Lavner Education</p><p>Taught Python programming fundamentals to classes of approximately 15 students, covering functions, loops, conditionals, data structures, and object-oriented programming. Led hands-on game development and automation projects, debugged student programs, and provided individualized technical guidance.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">MAY 2027</div><div><h3>Bachelor of Science in Computer Science</h3><p class="timeline-org">Ithaca College · Ithaca, NY</p><p>Expected graduation: May 2027.</p></div></article>
+      </div>
+    </section>
+
+    <section class="skills section-wrap" id="skills">
+      <div class="section-heading"><div><div class="section-label"><span>04</span> TOOLKIT</div><h2>Tools of the <span>trade.</span></h2></div><p>Technologies I've used to build projects, explore ideas, and solve problems.</p></div>
+      <div class="skill-groups">
+        <div class="skill-group"><h3>LANGUAGES</h3><p>Python <span>·</span> C <span>·</span> Java <span>·</span> JavaScript <span>·</span> HTML/CSS</p></div>
+        <div class="skill-group"><h3>FRAMEWORKS &amp; LIBRARIES</h3><p>PyTorch <span>·</span> React <span>·</span> React Native <span>·</span> Flask</p></div>
+        <div class="skill-group"><h3>SYSTEMS</h3><p>Linux <span>·</span> TCP/IP <span>·</span> HTTP <span>·</span> Socket Programming <span>·</span> POSIX Threads <span>·</span> TrueNAS</p></div>
+        <div class="skill-group"><h3>TOOLS &amp; CONCEPTS</h3><p>Git <span>·</span> GitHub <span>·</span> VS Code <span>·</span> IntelliJ IDEA <span>·</span> Data Structures &amp; Algorithms <span>·</span> OOP <span>·</span> Multithreading <span>·</span> Concurrency <span>·</span> Machine Learning</p></div>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="section-label"><span>05</span> GET IN TOUCH</div>
+      <div class="contact-main"><h2>Let's make<br><span>something work.</span></h2><p>I'm interested in connecting with engineers and teams building thoughtful software, especially in audio and creative technology.</p><a class="button button-primary" href="https://github.com/Quinnsmitth" target="_blank" rel="noreferrer">Find me on GitHub ↗</a></div>
+      <div class="contact-links"><a href="mailto:quinnsmitth@gmail.com">quinnsmitth@gmail.com <span>↗</span></a><a href="https://www.linkedin.com/in/quinnsmith29/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/Quinnsmitth" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="wordmark" href="#top">QS<span>.</span></a><span>BUILT WITH HTML &amp; CSS</span><span>© 2026 QUINTIN SMITH</span></footer>
+</body>
+</html>
