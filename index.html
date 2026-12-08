@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Quintin Smith is a computer science student building software across audio technology, machine learning, and systems engineering.">
-  <meta name="theme-color" content="#101b24">
+  <meta name="theme-color" content="#0b101d">
   <meta property="og:title" content="Quintin Smith — Software Engineer">
   <meta property="og:description" content="Software, audio technology, machine learning, and systems.">
   <meta property="og:type" content="website">
@@ -15,13 +15,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
   <header class="site-header">
     <a class="wordmark" href="#top" aria-label="Quintin Smith home">QS<span>.</span></a>
     <nav aria-label="Main navigation">
-      <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#beyond">Beyond</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
     </nav>
     <a class="header-link" href="https://github.com/Quinnsmitth" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
   </header>
@@ -44,7 +46,8 @@
         <img src="assets/qprof_large.png" alt="Professional headshot of Quintin Smith wearing a blue suit and tie">
         <div class="portrait-caption"><span>QUINTIN SMITH</span><span>SOFTWARE ENGINEERING</span></div>
       </div>
-      <div class="hero-index"><span>01 / 05</span><span>SCROLL TO EXPLORE</span></div>
+      <div class="hero-waveform" aria-hidden="true"></div>
+      <div class="hero-index"><span>01 / 06</span><span>↓ SCROLL TO EXPLORE</span></div>
     </section>
 
     <section class="intro section-wrap" id="about">
@@ -77,8 +80,30 @@
       </div>
     </section>
 
+    <section class="beyond section-wrap" id="beyond">
+      <div class="section-heading">
+        <div><div class="section-label"><span>03</span> BEYOND THE CODE</div><h2>Off the clock,<br><span>still turned up.</span></h2></div>
+        <p>The things that keep me curious, competitive, and creative when I'm away from a keyboard.</p>
+      </div>
+      <div class="hobby-grid">
+        <article class="hobby-card">
+          <div class="hobby-art guitar-art" aria-hidden="true"><span class="hobby-art-label">01 / GUITAR</span><div class="guitar-strings"></div><div class="guitar-pick"></div><span class="art-note">♪</span></div>
+          <div class="hobby-info"><div class="hobby-kicker">MAKING SOME NOISE</div><h3>Guitar &amp; tone</h3><p>Playing guitar is one of my favorite ways to unwind. I love chasing the sound of a great overdrive, experimenting with tone, and finding new things to learn.</p><div class="hobby-tags"><span>Guitar</span><span>Playing</span><span>Gear</span></div></div>
+        </article>
+        <article class="hobby-card">
+          <div class="hobby-art music-art" aria-hidden="true"><span class="hobby-art-label">02 / MUSIC</span><div class="studio-lights"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="record-disc"></div><span class="art-note">♫</span></div>
+          <div class="hobby-info"><div class="hobby-kicker">ALWAYS LISTENING</div><h3>Music &amp; production</h3><p>Music is a constant outside of school and work. I enjoy discovering new sounds, exploring production, and paying attention to the details that make a track feel alive.</p><div class="hobby-tags"><span>Music</span><span>Production</span><span>Listening</span></div></div>
+        </article>
+        <article class="hobby-card">
+          <div class="hobby-art wrestling-art" aria-hidden="true"><span class="hobby-art-label">03 / WRESTLING</span><div class="mat-circle mat-circle-one"></div><div class="mat-circle mat-circle-two"></div><span class="mat-mark">W</span></div>
+          <div class="hobby-info"><div class="hobby-kicker">DISCIPLINE &amp; GRIT</div><h3>Wrestling</h3><p>Wrestling has shaped the way I approach challenges: stay disciplined, keep learning, and be willing to put in the work when things get difficult.</p><div class="hobby-tags"><span>Competition</span><span>Discipline</span><span>Resilience</span></div></div>
+        </article>
+      </div>
+      <div class="beyond-footnote"><span>CURIOUS BY NATURE</span><span>CREATIVE BY HABIT</span><span>COMPETITIVE BY DEFAULT</span></div>
+    </section>
+
     <section class="experience section-wrap" id="experience">
-      <div class="section-label"><span>03</span> EXPERIENCE &amp; EDUCATION</div>
+      <div class="section-label"><span>04</span> EXPERIENCE &amp; EDUCATION</div>
       <div class="timeline">
         <article class="timeline-item"><div class="timeline-date">SUMMER 2025</div><div><h3>Python Instructor</h3><p class="timeline-org">Lavner Education</p><p>Taught Python programming fundamentals to classes of approximately 15 students, covering functions, loops, conditionals, data structures, and object-oriented programming. Led hands-on game development and automation projects, debugged student programs, and provided individualized technical guidance.</p></div></article>
         <article class="timeline-item"><div class="timeline-date">MAY 2027</div><div><h3>Bachelor of Science in Computer Science</h3><p class="timeline-org">Ithaca College · Ithaca, NY</p><p>Expected graduation: May 2027.</p></div></article>
@@ -86,7 +111,7 @@
     </section>
 
     <section class="skills section-wrap" id="skills">
-      <div class="section-heading"><div><div class="section-label"><span>04</span> TOOLKIT</div><h2>Tools of the <span>trade.</span></h2></div><p>Technologies I've used to build projects, explore ideas, and solve problems.</p></div>
+      <div class="section-heading"><div><div class="section-label"><span>05</span> TOOLKIT</div><h2>Tools of the <span>trade.</span></h2></div><p>Technologies I've used to build projects, explore ideas, and solve problems.</p></div>
       <div class="skill-groups">
         <div class="skill-group"><h3>LANGUAGES</h3><p>Python <span>·</span> C <span>·</span> Java <span>·</span> JavaScript <span>·</span> HTML/CSS</p></div>
         <div class="skill-group"><h3>FRAMEWORKS &amp; LIBRARIES</h3><p>PyTorch <span>·</span> React <span>·</span> React Native <span>·</span> Flask</p></div>
@@ -96,7 +121,7 @@
     </section>
 
     <section class="contact section-wrap" id="contact">
-      <div class="section-label"><span>05</span> GET IN TOUCH</div>
+      <div class="section-label"><span>06</span> GET IN TOUCH</div>
       <div class="contact-main"><h2>Let's make<br><span>something work.</span></h2><p>I'm interested in connecting with engineers and teams building thoughtful software, especially in audio and creative technology.</p><a class="button button-primary" href="https://github.com/Quinnsmitth" target="_blank" rel="noreferrer">Find me on GitHub ↗</a></div>
       <div class="contact-links"><a href="mailto:quinnsmitth@gmail.com">quinnsmitth@gmail.com <span>↗</span></a><a href="https://www.linkedin.com/in/quinnsmith29/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/Quinnsmitth" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div>
     </section>

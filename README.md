@@ -1,25 +1,32 @@
-# Quintin Smith — Professional Homepage
+# Quintin Smith — Portfolio
 
-Static portfolio built with semantic HTML and CSS for GitHub Pages.
+A responsive, single-page software engineering portfolio built with semantic HTML, CSS, and vanilla JavaScript.
 
-## Preview locally
-Open `index.html` in a browser, or run:
+## Run locally
+
+Open `index.html` in a browser, or serve the folder with:
+
 ```bash
 python3 -m http.server 8000
 ```
-Then visit http://localhost:8000.
 
-## Publish
-1. Create/use the public repository named exactly `Quinnsmitth.github.io`.
-2. Push these files to the `main` branch.
-3. In Settings → Pages, choose Deploy from a branch, `main`, and `/ (root)`.
+Then visit `http://localhost:8000`.
 
-## Included assets
-- `assets/headshot.jpg` — supplied professional headshot
-- `assets/2-Resume.pdf` — supplied one-page resume
-- `assets/favicon.svg` — site favicon
+## Publish to GitHub Pages
 
-## Verify before final submission
-- The resume lists three projects. NeuroPedal has a direct repository link; the proxy and home-lab cards currently link to the GitHub profile because their individual repository URLs were not provided.
-- Confirm the individual repository URLs for the proxy and home lab, if public.
-- Check the published page and every link after deployment.
+1. Extract this archive.
+2. Open your `Quinnsmitth.github.io` repository on GitHub.
+3. Upload the **contents** of this folder to the repository root, replacing the existing `index.html`, `style.css`, and adding `script.js`.
+4. Keep the `assets` folder in the repository.
+5. Commit the changes. GitHub Pages will publish the update automatically.
+
+## Design and interaction
+
+- Midnight navy / violet surfaces with warm orange-to-pink accents and audio-wave details.
+- Responsive layout for desktop, tablet, and mobile.
+- Animated waveform in the hero.
+- Scroll-triggered section and project-card reveals.
+- Active navigation state and reading progress indicator.
+- Respects `prefers-reduced-motion`.
+
+All animations use lightweight CSS and vanilla JavaScript; there are no build tools or dependencies.
